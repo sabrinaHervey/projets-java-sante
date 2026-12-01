@@ -14,7 +14,7 @@ Mon parcours d'apprentissage Java : 12 étapes progressives appliquées au secte
 | 6 | Rappel de médicaments | dates et heures | Terminé |
 | 7 | Tests unitaires | Maven, JUnit | Terminé |
 | 8 | Prise de rendez-vous | relations entre classes, `HashMap` | Terminé |
-| 9 | Carnet de santé | fichiers, exceptions | À venir |
+| 9 | Carnet de santé | fichiers, exceptions | En cours |
 | 10 | Triage aux urgences | `PriorityQueue`, `Comparable` | À venir |
 | 11 | Stock de pharmacie | héritage, interfaces, base de données | À venir |
 | 12 | Interface graphique | JavaFX | À venir |
